@@ -3,149 +3,296 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Resume</title>
+    <title>Resume | Craig Gratton</title>
+    <meta
+      name="description"
+      content="Resume for Craig Gratton, covering security analysis, Data Center operations, cybersecurity education, certifications, and technical skills."
+    />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230B1214'/%3E%3Crect x='1.5' y='1.5' width='29' height='29' rx='6.5' fill='none' stroke='%232EC9B3' stroke-width='2'/%3E%3Ctext x='16' y='21' text-anchor='middle' font-family='Segoe UI, Arial, sans-serif' font-size='11' font-weight='700' fill='%232EC9B3'%3ECG%3C/text%3E%3C/svg%3E"
+    />
     <link rel="stylesheet" href="Style/index.css" />
-    <link rel="stylesheet" href="Style/all.min.css" />
   </head>
   <body>
-    <nav>
-      <h2 id="logo"><a href="/">Craig Gratton</a></h2>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="index.html">Craig Gratton</a>
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="primary-nav"
+        >
+          Menu
+        </button>
+        <nav id="primary-nav" class="site-nav" aria-label="Primary">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="resume.html" aria-current="page">Resume</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
 
-      <ul class="navigation-items">
+    <main id="main" class="wrap stack">
+      <section class="hero">
+        <p class="eyebrow">Resume</p>
+        <h1>Professional Experience</h1>
+        <p class="lede">
+          Security analysis, Data Center operations, and continued study in
+          cybersecurity and Information Assurance.
+        </p>
+      </section>
 
-        <!--  NOTE:  Insert Menu items here-->
-        <li class="navigation-item"><a href="index.html">Home</a></li>
-        <li class="navigation-item"><a href="resume.html">Resume</a></li>
-        <!--
-        <li class="navigation-item"><a href="#skills">Skills</a></li>
-            -->
-            <li class="navigation-item"><a href="projects.html">Projects</a></li>
-            <li class="navigation-item"><a href="blog.html">Blog</a></li>
-        <li class="navigation-item"><a href="contact.html">Contact</a></li>
-      </ul>
-    </nav>
-    <main>
-        <section>
-            <h3 class="sectionHeader">Professional Summary</h3>
-            <p>
-           <!--  I served in the United States Navy for 9 years as an Aviation Ordnanceman with 2 Depoyments on the USS John C. Stennis for Operations Southern Watch and Enduring Freedom.  After my time was up on the USS John C. Stennis I continued on with my Naval Career to the Super Hornet Squadron VFA-122 based out of NAS Lemoore in the Central Valley of California.  After my Honorable Discharge from the Navy I decided to move back to the Buffalo Area and eventually enrolled in Erie Community College where I first decided to major in Computer Science and then I decided to switch to IT with a concentration in Oracle PL/SQL.
-               After graduating from ECC I immediately decided to enroll in Alfred State's Bachelor of Technology in Network Administation.  
-      
-                --> 
-            </p>
-          </section>
+      <section class="section-card" aria-labelledby="summary-heading">
+        <h2 id="summary-heading">Professional Summary</h2>
+        <p>
+          Security Analyst and Data Center Technician with experience in SIEM
+          monitoring, incident documentation, client support, and production
+          infrastructure work. Background includes U.S. Navy service,
+          cybersecurity education, and a Homelab used for detection practice and
+          secure self-hosting.
+        </p>
+      </section>
 
-          <hr>
+      <section class="section-card" aria-labelledby="experience-heading">
+        <h2 id="experience-heading">Experience</h2>
 
-          <section>
-            <h3 class="sectionHeader">Professional Experience</h3>
-            <p>
-            <!--  Quamquam fore cupidatat ad amet sempiternum commodo elit litteris.
-              Tamen ab litteris, do export mandaremus probant.
-              Quid ullamco familiaritatem te offendit duis quo quibusdam comprehenderit.
-      
-              -->
-            </p>
-            <ul>
-              <li class="sectionSubHeader"><strong>Datasure24 – Buffalo, NY</strong> </a></li>
-                <ul>
-                  <li >Security Analyst</li>
-                  <li>June 2018 – March 2020</li>
-                  <li>Responsibilities</li>
-                  <ul>
-                    <li>Monitored and reviewed Security Information and Event Management (SIEM) Alarms. Analyzed alarms and recorded possible security incidents and events to our internal ticketing system as appropriate. Elevate alarms to a Tier 2 Security Analyst when pertinent.</li>
-                    <li>Assisted with the development and improvement of internal SOP’s to improve incident response times, analysis of incidents and alarms, and overall security analyst functions.</li>
-                    <li>Pre-Assessment deliverables related to NIST frameworks, HIPPA, DFARS, PCI for clients undergoing audits or onboarding new clients</li>
-                    <li>Incident Response including Malware, Ransomware, DDoS and Malicious Insider and researched unknown exploits or intrusion attempts</li>
-                  </ul>
-                </ul><br>
-              <li class="sectionSubHeader"><strong>Tek Systems – Buffalo, NY</strong></li>
-                <ul>
-                  <li>Help Desk Analyst</li>
-                  <li>October 2017 – November 2017</li>
-                  <li>Responsibilities</li>
-                  <ul>
-                    <li>Worked an 8-week contract for Kaleida Health supporting the opening of Oshei Children’s Hospital</li>
-                    <li>Provided Level 1 Technical Support and troubleshooting, and escalated tickets as appropriate</li>
-                    <li>Tested alarm systems, phones and clinical hardware and computer systems prior to hospital opening to make sure they were in proper working order</li>
-                  </ul>
-                </ul><br>
-              <li class="sectionSubHeader"><strong>Kelly Services – Buffalo, NY</strong></li>
-                <ul>
-                  <li >Help Desk Analyst</li>
-                  <li>February 2017 – June 2017</li>
-                  <li>Responsibilities</li>
-                  <ul>
-                    <li>Worked as a sub-contractor of IBM on the NYS ITS Service Desk providing Level 1 Technical Support</li>
-                    <li>Troubleshoot, diagnose and resolve or escalate Level 1 incidents as necessary</li>
-                    <li>Provided customer support to clients via telephone, chat and email</li>
-                  </ul>
-                </ul>
-            </ul>
-          </section>
+        <article class="job">
+          <h3>Datacenter Technician II</h3>
+          <p class="job-role">ColoCrossing · Buffalo, NY</p>
+          <p class="meta">June 2023 – Present · Promoted from Datacenter Technician</p>
+          <ul class="clean">
+            <li>Support ticketing systems and client requests in a live Data Center environment.</li>
+            <li>Build and install custom servers to specification, including rack and stack.</li>
+            <li>Install and maintain CAT5 and CAT6 cabling and support load balancing work.</li>
+            <li>Help maintain 99% Data Center uptime through careful operational practice.</li>
+            <li>Track emerging cyber threats, AI-driven threat activity, and security vulnerabilities relevant to data center infrastructure (since October 2026).</li>
+            <li>Created and maintain an internal Slack alerting channel to notify employees of potential system vulnerabilities and emerging security risks.</li>
+          </ul>
+        </article>
 
-          <hr>
-          <!-- Education -->
-          <section>
-            <h3 class="sectionHeader">Education</h3>
-              <ul>
-                <li>Western Governors University – Online</li>
-                  <ul>
-                    <li>B.S. in Cybersecurity and Information Assurance (Currently Attending)</li>
-                    <li>Program includes over 10 industry certifications including CompTIA Security+, CySA+</li>
-                  </ul><br>
-                <li>SUNY College Of Technology - Alfred State</li>
-                  <ul>
-                    <li>Earned 60 Semester hours in Network Administration</li>
-                    <li>Activities: Alfred State Information Security Team (Competitive Cyber Security Club)</li>
-                  </ul><br>
-                <li>Erie Community College</li>
-                  <ul>
-                    <li>A.A.S. in Information Technology</li>
-                    <li>Activities: Phi Theta Kappa Honors Society, Vice-President Veterans Club</li>
-                  </ul>
-              </ul>
-          </section>
-          
-          <hr>
-          <!-- Certifications -->
-          <section>
-            <h3 class="sectionHeader">Certifications</h3>
-              <ul id="certList">
-                <li>            CompTIA A+          </li>
-                <li>            CompTIA Security+          </li>
-                <li>            Fortinet NSE2          </li>
-                
-              </ul>
-          </section>
-          <hr>
-          <!-- Skills -->
-          <section>
-            <h3 class="sectionHeader">Skills</h3>
-              <ul id="skillsList">
-                <li>            Incident Response          </li>
-                <li>            Wireshark          </li>
-                <li>            NMAP          </li>
-                <li>            Vulnerability Scanning          </li>
-                <li>            AlienVault SIEM          </li>
-                <li>            Windows & Linux          </li>
-                <li>            VMware Workstation Pro          </li>
-                <li>            Security Monitoring          </li>
-                <li>            Analytical Ability          </li>
-                <li>            Techical Aptitude          </li>
-                <li>            Being On Time         </li>
-                <li>            HTML & CSS          </li>
-              </ul>
-          </section>
-          <hr>
-          <!-- Contact -->
-          <section>
-             
-            <h3 class="sectionHeader">Contact  Note: Before calling, please email me to schedule an appointment.</h3>
+        <article class="job">
+          <h3>Security Analyst</h3>
+          <p class="job-role">Datasure24 · Buffalo, NY</p>
+          <p class="meta">June 2018 – March 2020</p>
+          <ul class="clean">
+            <li>
+              Monitored and reviewed SIEM alarms, analyzed events, and recorded
+              possible security incidents in the internal ticketing system.
+              Escalated alarms to a Tier 2 Security Analyst when warranted.
+            </li>
+            <li>
+              Helped develop and improve internal SOPs to strengthen incident
+              response times, alarm analysis, and day-to-day analyst workflow.
+            </li>
+            <li>
+              Prepared pre-assessment deliverables related to NIST Frameworks,
+              HIPAA, DFARS, and PCI for clients undergoing audits or onboarding.
+            </li>
+            <li>
+              Supported incident response for malware, ransomware, DDoS, and
+              malicious insider activity, and researched unknown exploits or
+              intrusion attempts.
+            </li>
+          </ul>
+        </article>
 
-            <a href="mailto:craiggratton@gmail.com?subject=Resume">craiggratton@gmail.com </a><br>
-              
-            </section>
+        <article class="job">
+          <h3>Help Desk Analyst</h3>
+          <p class="job-role">Tek Systems · Kaleida Health · Buffalo, NY</p>
+          <p class="meta">October 2017 – November 2017</p>
+          <ul class="clean">
+            <li>
+              Completed an eight-week contract supporting the opening of Oishei
+              Children’s Hospital.
+            </li>
+            <li>
+              Provided Level 1 Technical Support, troubleshooting, and ticket
+              escalation as needed.
+            </li>
+            <li>
+              Tested alarm systems, phones, clinical hardware, and computer
+              systems before the hospital opened.
+            </li>
+          </ul>
+        </article>
+
+        <article class="job">
+          <h3>Help Desk Analyst</h3>
+          <p class="job-role">Kelly Services · NYS ITS Service Desk · Buffalo, NY</p>
+          <p class="meta">February 2017 – June 2017</p>
+          <ul class="clean">
+            <li>
+              Worked as a subcontractor of IBM providing Level 1 Technical
+              Support on the NYS ITS Service Desk.
+            </li>
+            <li>
+              Troubleshot, diagnosed, resolved, or escalated Level 1 incidents.
+            </li>
+            <li>
+              Provided customer support by telephone, chat, and email.
+            </li>
+          </ul>
+        </article>
+
+        <article class="job">
+          <h3>Aviation Ordnanceman</h3>
+          <p class="job-role">U.S. Navy</p>
+          <p class="meta">July 1998 – June 2007 · Inactive Secret Clearance</p>
+        </article>
+      </section>
+
+      <section class="section-card" aria-labelledby="education-heading">
+        <h2 id="education-heading">Education</h2>
+
+        <article class="edu-item">
+          <h3>Western Governors University</h3>
+          <p class="edu-detail">
+            Coursework toward B.S. in Cybersecurity and Information Assurance
+          </p>
+          <p class="meta">Near Completion · Started July 2021</p>
+        </article>
+
+        <article class="edu-item">
+          <h3>Fullstack Academy</h3>
+          <p class="edu-detail">Cybersecurity Analytics Bootcamp</p>
+          <p class="meta">December 2022 – June 2023</p>
+          <p>
+            Six-month Red Team and Blue Team program covering Wireshark, TCPdump,
+            Snort, Firewall ACLs, NIST, and MITRE ATT&amp;CK.
+          </p>
+        </article>
+
+        <article class="edu-item">
+          <h3>SUNY College of Technology (Alfred State)</h3>
+          <p class="edu-detail">
+            Coursework toward B.T. in Network Administration, 59 credits
+          </p>
+          <p class="meta">August 2013 – May 2016</p>
+          <p>Information Security Team, including NECCDC competition.</p>
+        </article>
+
+        <article class="edu-item">
+          <h3>SUNY Erie</h3>
+          <p class="edu-detail">A.A.S. in Information Technology</p>
+          <p class="meta">August 2010 – May 2013</p>
+        </article>
+      </section>
+
+      <section class="section-card" aria-labelledby="certs-heading">
+        <h2 id="certs-heading">Certifications &amp; Affiliations</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">Credential</th>
+                <th scope="col">Status</th>
+                <th scope="col">Dates</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>CompTIA Security+</td>
+                <td>Active</td>
+                <td>Jul 2025 – Jul 2028</td>
+              </tr>
+              <tr>
+                <td>CompTIA A+</td>
+                <td>Active</td>
+                <td>Jun 2025 – Jun 2028</td>
+              </tr>
+              <tr>
+                <td>CompTIA CySA+ (CS0-004)</td>
+                <td>In Progress</td>
+                <td>—</td>
+              </tr>
+              <tr>
+                <td>VetSec, Inc.</td>
+                <td>Member</td>
+                <td>Since 2020</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="section-card" aria-labelledby="skills-heading">
+        <h2 id="skills-heading">Technical Skills</h2>
+
+        <div class="skill-group">
+          <h3>Security &amp; SIEM</h3>
+          <ul class="tag-list">
+            <li>Incident Response</li>
+            <li>Security Monitoring</li>
+            <li>SIEM Alarm Review</li>
+            <li>Vulnerability Scanning</li>
+            <li>Wireshark</li>
+            <li>Nmap</li>
+            <li>Snort</li>
+            <li>MITRE ATT&amp;CK</li>
+            <li>NIST Frameworks</li>
+          </ul>
+        </div>
+
+        <div class="skill-group">
+          <h3>Linux &amp; Infrastructure</h3>
+          <ul class="tag-list">
+            <li>Linux</li>
+            <li>Windows</li>
+            <li>VMware Workstation Pro</li>
+            <li>Server Builds</li>
+            <li>Ticketing Systems</li>
+          </ul>
+        </div>
+
+        <div class="skill-group">
+          <h3>Networking &amp; Data Center</h3>
+          <ul class="tag-list">
+            <li>TCP/IP</li>
+            <li>CAT5/CAT6 Cabling</li>
+            <li>Rack and Stack</li>
+            <li>Load Balancing</li>
+            <li>Firewall ACLs</li>
+            <li>TCPdump</li>
+          </ul>
+        </div>
+
+        <div class="skill-group">
+          <h3>Scripting &amp; Web</h3>
+          <ul class="tag-list">
+            <li>HTML</li>
+            <li>CSS</li>
+          </ul>
+        </div>
+      </section>
     </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <p>Craig Gratton · Security Analyst</p>
+        <p>
+          <a
+            href="https://www.linkedin.com/in/craig-gratton"
+            rel="noopener noreferrer"
+            >LinkedIn</a
+          >
+        </p>
+      </div>
+    </footer>
+
+    <script>
+      const toggle = document.querySelector(".nav-toggle");
+      const nav = document.querySelector("#primary-nav");
+      toggle.addEventListener("click", () => {
+        const open = nav.classList.toggle("is-open");
+        toggle.setAttribute("aria-expanded", String(open));
+      });
+    </script>
   </body>
 </html>
