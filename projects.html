@@ -6,7 +6,7 @@
     <title>Projects | Craig Gratton</title>
     <meta
       name="description"
-      content="Security Analyst portfolio projects covering a Self-Hosted Git Server, a Homelab SIEM Detection Lab, and a Portfolio Architecture Refresh."
+      content="Security Analyst portfolio projects covering a Self-Hosted Git Server, a Homelab SIEM Detection Lab, VulnScan, and a Portfolio Architecture Refresh."
     />
     <link
       rel="icon"
@@ -45,9 +45,9 @@
         <h1>Security Analyst Portfolio</h1>
         <p class="lede">
           Homelab and portfolio work focused on private hosting, detection
-          practice, and clear technical documentation. Write-ups stay factual
-          and omit private addressing, hostnames, and internal infrastructure
-          details.
+          practice, authorized-host vulnerability assessment, and clear
+          technical documentation. Write-ups stay factual and omit private
+          addressing, hostnames, and internal infrastructure details.
         </p>
       </section>
 
@@ -158,6 +158,59 @@
           <li>Expand the set of documented detection exercises.</li>
           <li>Keep write-ups focused on method, evidence, and lessons learned.</li>
           <li>Continue using the lab as CySA+ preparation.</li>
+        </ul>
+      </article>
+
+      <article class="project-card" id="vulnscan">
+        <p class="meta">Homelab · Vulnerability Assessment</p>
+        <h2>VulnScan — Authorized-Host Vulnerability Scanner</h2>
+        <p>
+          Python-based vulnerability scanner for authorized hosts that generates
+          structured, Qualys-style HTML and PDF reports with CVSS scoring to
+          support repeatable vulnerability management workflows.
+        </p>
+        <ul class="tag-list">
+          <li>Python</li>
+          <li>HTML/PDF Reporting</li>
+          <li>CVSS Scoring</li>
+          <li>Vulnerability Management</li>
+        </ul>
+
+        <h3>Overview &amp; Goal</h3>
+        <p>
+          The goal is a working personal homelab tool that makes vulnerability
+          assessment repeatable: complete an assessment, then review the
+          results in a consistent report. The project is maintained in a
+          private repository.
+        </p>
+
+        <h3>Architecture / Security Design</h3>
+        <p>
+          The scanner is launched from a custom Python cybersecurity utility
+          menu. Reporting is part of that same workflow, with assessment
+          results written as structured HTML and PDF output for later review.
+        </p>
+
+        <h3>Tools &amp; Stack</h3>
+        <ul class="clean">
+          <li>Python</li>
+          <li>HTML/PDF Reporting</li>
+          <li>CVSS Scoring</li>
+          <li>Custom Python cybersecurity utility menu</li>
+        </ul>
+
+        <h3>Security Angle</h3>
+        <p>
+          Use is strictly scoped to authorized homelab and testing targets,
+          pairing repeatable vulnerability assessment with clear, prioritized
+          reporting aligned with defensive vulnerability management practices.
+        </p>
+
+        <h3>Next Steps</h3>
+        <ul class="clean">
+          <li>Finalize the tool's name for public write-ups.</li>
+          <li>Continue expanding structured HTML and PDF reporting.</li>
+          <li>Add sanitized sample output to the portfolio write-up.</li>
         </ul>
       </article>
 
