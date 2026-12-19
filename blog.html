@@ -3,69 +3,111 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Blog</title>
+    <title>Blog | Craig Gratton</title>
+    <meta
+      name="description"
+      content="Archive of cybersecurity notes by Craig Gratton, including a December 2022 entry on ChatGPT and script kiddies."
+    />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230B1214'/%3E%3Crect x='1.5' y='1.5' width='29' height='29' rx='6.5' fill='none' stroke='%232EC9B3' stroke-width='2'/%3E%3Ctext x='16' y='21' text-anchor='middle' font-family='Segoe UI, Arial, sans-serif' font-size='11' font-weight='700' fill='%232EC9B3'%3ECG%3C/text%3E%3C/svg%3E"
+    />
     <link rel="stylesheet" href="Style/index.css" />
-    <link rel="stylesheet" href="Style/all.min.css" />
   </head>
   <body>
-    <nav>
-      <h2 id="logo"></h2>
-      <ul class="navigation-items">
-        <li class="navigation-item"><a href="index.html">Home</a></li>
-        <li class="navigation-item"><a href="resume.html">Resume</a></li>
-        <!--
-        <li class="navigation-item"><a href="#skills">Skills</a></li>
-            -->
-        <li class="navigation-item"><a href="projects.html">Projects</a></li>
-        <li class="navigation-item"><a href="blog.html">Blog</a></li>
-        <li class="navigation-item"><a href="contact.html">Contact</a></li>
-      </ul>
-    </nav>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="index.html">Craig Gratton</a>
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="primary-nav"
+        >
+          Menu
+        </button>
+        <nav id="primary-nav" class="site-nav" aria-label="Primary">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="resume.html">Resume</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="blog.html" aria-current="page">Blog</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
 
-    <main>
-       
+    <main id="main" class="wrap">
+      <section class="hero">
+        <p class="eyebrow">Blog</p>
+        <h1>Notes and archive</h1>
+        <p class="lede">
+          This page holds cybersecurity notes and a dated archive entry. Newer
+          technical write-ups are collected on the Projects page.
+        </p>
+      </section>
 
-       <h2><p>
-        This blog will focus on current events in Cyber Security, and include tips on how to protect yourself from being a victim of a cyber attack as well as General Blogging.
-
-        <br><br>
-        Developing this blog is a work in progress and you may notice changes from time to time.  I'm currently studying Flask / Django and I'm developing a blog system.
-
-      </p></h2>
-
-      <hr style="height:3px;border-width:0;color:gray;background-color:gray">
-
-
-      <h2><p>12/14/22 - Note to Employers.</p></h2>
-      
-      <p>
-        If you look at my resume, you may notice I haven't been employed since the start of COVID (I was laid off).  This isn't due to a lack of trying, however, as I've submitted over 
-        150 job applications and have had over 30 interviews.  My take from the limited feedback that I get is that there is a concern because I don't drive.  However, 
-        I don't believe their should be any cause for concern.  As my prior manager at Datasure24 can attest to is that I'm dependable to show up to work on time and can 
-        be counted on to come in and work overtime if needed.  I'm an <strong>Eagle Scout </strong>and <strong>U.S. Navy Veteran </strong>and many of the core values / creeds / laws and oaths of both
-        organizations still resenate with me to this day; honor, courage, comittment, loyalty, trustworthy, etc.
-      </p>
-
-      <hr style="height:3px;border-width:0;color:gray;background-color:gray">
-
-      <h2><p>12/17/22  - ChatGPT and Script Kiddies</p></h2>
-
-      <p>
-         <a href="https://chat.openai.com/chat" target="_blank" rel="noreferrer noopener">ChatGPT</a> is an AI chatbot that is developed by OpenAI, and it answers the questions that users ask it without referencing the internet for answers with 
-         a high amount of accuracy.  There are limitations though, it doesn't know about current events due to not being able to reference the internet.  It's not suposed to be able to be used for 
-         nefarious purposes directly, however, as referenced<a href="https://www.youtube.com/watch?v=mzbLI6uumS8" target="_blank" rel="noreferrer noopener">here</a>in this youtube video as you can see it doesn't answer the direct question and speaks of it illegaility.
-         However, when posing the question in a scenario, the user can get the desired results.  
-      </p>
-      <p>
-        In my opinion AI can be useful, however, when put in the wrong hands with someone with evil intent it can cause havoc.  I'll will be posting more about AI and chatGPT in the future.
-      </p>
-
-
-
-
-
-      
-
-
+      <article class="archive-card">
+        <p class="meta">
+          <time datetime="2022-12-17">December 17, 2022</time>
+          · Archive
+        </p>
+        <h2>ChatGPT and Script Kiddies</h2>
+        <p>
+          <a
+            href="https://chat.openai.com/chat"
+            target="_blank"
+            rel="noopener noreferrer"
+            >ChatGPT</a
+          >
+          is an AI chatbot developed by OpenAI. It answers user questions
+          without browsing the internet and, at the time of this note, often
+          did so with a high degree of apparent accuracy. It also had clear
+          limitations, including a lack of current-events knowledge because it
+          could not reference the live web.
+        </p>
+        <p>
+          The service was not supposed to be used for harmful purposes
+          directly. As shown
+          <a
+            href="https://www.youtube.com/watch?v=mzbLI6uumS8"
+            target="_blank"
+            rel="noopener noreferrer"
+            >in this YouTube video</a
+          >, a direct request can be refused with a note about illegality.
+          When the same request is framed as a scenario, a user may still
+          receive the desired result.
+        </p>
+        <p>
+          AI can be useful. In the wrong hands, and with harmful intent, it can
+          also cause damage. This archive entry records that concern as of
+          December 2022.
+        </p>
+      </article>
     </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <p>Craig Gratton · Security Analyst</p>
+        <p>
+          <a
+            href="https://www.linkedin.com/in/craig-gratton"
+            rel="noopener noreferrer"
+            >LinkedIn</a
+          >
+        </p>
+      </div>
+    </footer>
+
+    <script>
+      const toggle = document.querySelector(".nav-toggle");
+      const nav = document.querySelector("#primary-nav");
+      toggle.addEventListener("click", () => {
+        const open = nav.classList.toggle("is-open");
+        toggle.setAttribute("aria-expanded", String(open));
+      });
+    </script>
   </body>
+</html>

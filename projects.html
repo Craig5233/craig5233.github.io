@@ -3,45 +3,237 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Projects</title>
+    <title>Projects | Craig Gratton</title>
+    <meta
+      name="description"
+      content="Security analyst portfolio projects covering a self-hosted Git server, a homelab SIEM detection lab, and a portfolio architecture refresh."
+    />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230B1214'/%3E%3Crect x='1.5' y='1.5' width='29' height='29' rx='6.5' fill='none' stroke='%232EC9B3' stroke-width='2'/%3E%3Ctext x='16' y='21' text-anchor='middle' font-family='Segoe UI, Arial, sans-serif' font-size='11' font-weight='700' fill='%232EC9B3'%3ECG%3C/text%3E%3C/svg%3E"
+    />
     <link rel="stylesheet" href="Style/index.css" />
-    <link rel="stylesheet" href="Style/all.min.css" />
   </head>
   <body>
-    <nav>
-      <h2 id="logo"></h2>
-      <ul class="navigation-items">
-        <li class="navigation-item"><a href="index.html">Home</a></li>
-        <li class="navigation-item"><a href="resume.html">Resume</a></li>
-        <!--
-        <li class="navigation-item"><a href="#skills">Skills</a></li>
-            -->
-        <li class="navigation-item"><a href="projects.html">Projects</a></li>
-        <li class="navigation-item"><a href="blog.html">Blog</a></li>
-        <li class="navigation-item"><a href="contact.html">Contact</a></li>
-      </ul>
-    </nav>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="index.html">Craig Gratton</a>
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="primary-nav"
+        >
+          Menu
+        </button>
+        <nav id="primary-nav" class="site-nav" aria-label="Primary">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="resume.html">Resume</a></li>
+            <li><a href="projects.html" aria-current="page">Projects</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
 
-    <main>
-       <h1> <p style="background-color:rgb(255, 30, 30);"><strong>NOTE:  THIS PAGE IS CURRENTLY UNDER CONSTRUCTION</strong></p></h1>
+    <main id="main" class="wrap">
+      <section class="hero">
+        <p class="eyebrow">Projects</p>
+        <h1>Security analyst portfolio</h1>
+        <p class="lede">
+          Homelab and portfolio work focused on private hosting, detection
+          practice, and clear technical documentation. Write-ups stay factual
+          and omit private addressing, hostnames, and internal infrastructure
+          details.
+        </p>
+      </section>
 
-        <p>I will be using this page to list and link to personal and professional projects.</p>
-        <br>
-        <p>I will be concentrating on projects that focus on Cyber Security and Python.</p>
-        <br>
-        <p>Some ideas I currently have include:</p>
-        
+      <article class="project-card" id="git-server">
+        <p class="meta">Homelab · Source control</p>
+        <h2>Self-Hosted Git Server</h2>
+        <p>
+          Private Git hosting on an Ubuntu virtual machine using containerized
+          Forgejo and Tailscale for access without exposed router ports.
+        </p>
+        <ul class="tag-list">
+          <li>Ubuntu</li>
+          <li>Forgejo</li>
+          <li>Tailscale</li>
+          <li>Containers</li>
+        </ul>
 
-        <ol type="1">
-            <li>My first project is to learn Django and host this website on a Django App</li>
-            <li>A blog, it will be IT and Security related</li>
-            <li>Setting up Security Onion with all the bells and whistles, will include a technical paper hosted on the site.</li>
-            <li>A password cracker written in Python</li>
-            <li>A password generator written in Python</li>
-            <li>A chatbot, possibly a security related bot. </li>
-            <li></li>
-        </ol>
+        <h3>Overview &amp; Goal</h3>
+        <p>
+          The goal is to keep personal and lab repositories on a self-hosted
+          Git service rather than relying only on a public forge. The service
+          is intended for private use, with administrative control remaining on
+          infrastructure I operate.
+        </p>
 
+        <h3>Architecture / Security Design</h3>
+        <p>
+          Forgejo runs in containers on an Ubuntu VM. Remote access is provided
+          through Tailscale so the Git service can be reached without opening
+          inbound ports on the home router. The design keeps the application
+          off the public WAN and limits access to authenticated overlay
+          connections.
+        </p>
 
+        <h3>Tools &amp; Stack</h3>
+        <ul class="clean">
+          <li>Ubuntu virtual machine</li>
+          <li>Containerized Forgejo</li>
+          <li>Tailscale for zero-trust remote access</li>
+        </ul>
+
+        <h3>Security Angle</h3>
+        <p>
+          This design reduces exposure associated with MITRE ATT&amp;CK
+          <span class="mono">T1190</span> (Exploit Public-Facing Application)
+          and <span class="mono">T1133</span> (External Remote Services) by
+          keeping the Git service unpublished on the internet and requiring
+          authenticated private access instead of a publicly reachable login
+          page.
+        </p>
+
+        <h3>Next Steps</h3>
+        <ul class="clean">
+          <li>Document backup and restore procedures for repositories.</li>
+          <li>Review access control and account hygiene on a regular schedule.</li>
+          <li>Publish sanitized build notes that omit private addressing.</li>
+        </ul>
+      </article>
+
+      <article class="project-card" id="siem-lab">
+        <p class="meta">Homelab · Detection</p>
+        <h2>Homelab SIEM &amp; Detection Lab</h2>
+        <p>
+          Blue-team lab for log collection, alert triage, and MITRE
+          ATT&amp;CK-aligned detection exercises that support CompTIA CySA+
+          (CS0-004) preparation.
+        </p>
+        <ul class="tag-list">
+          <li>SIEM</li>
+          <li>Log collection</li>
+          <li>Alert triage</li>
+          <li>MITRE ATT&amp;CK</li>
+        </ul>
+
+        <h3>Overview &amp; Goal</h3>
+        <p>
+          The lab is a practice environment for collecting logs, reviewing
+          alerts, and writing down what a detection did or did not catch. The
+          goal is repeatable blue-team exercise, not a production monitoring
+          claim.
+        </p>
+
+        <h3>Architecture / Security Design</h3>
+        <p>
+          Lab systems generate activity that is collected for review in a SIEM.
+          Exercises are planned around observable events, alert quality, and
+          the difference between noisy telemetry and useful detections. Lab
+          notes stay sanitized and exclude private network details.
+        </p>
+
+        <h3>Tools &amp; Stack</h3>
+        <ul class="clean">
+          <li>Homelab virtual machines</li>
+          <li>SIEM log collection and alert review</li>
+          <li>MITRE ATT&amp;CK as a detection checklist</li>
+        </ul>
+
+        <h3>Security Angle</h3>
+        <p>
+          Detection exercises are mapped to MITRE ATT&amp;CK so each lab pass
+          has a defined technique, a data source, and a triage note. That
+          mapping supports CySA+ study in threat detection, analysis, and
+          response documentation.
+        </p>
+
+        <h3>Next Steps</h3>
+        <ul class="clean">
+          <li>Expand the set of documented detection exercises.</li>
+          <li>Keep write-ups focused on method, evidence, and lessons learned.</li>
+          <li>Continue using the lab as CySA+ preparation.</li>
+        </ul>
+      </article>
+
+      <article class="project-card" id="portfolio-refresh">
+        <p class="meta">Portfolio · Web</p>
+        <h2>Portfolio Architecture Refresh</h2>
+        <p>
+          Modernizing this static GitHub Pages portfolio with a clean Signal
+          design system, with a later transition planned to a self-hosted
+          Django portfolio.
+        </p>
+        <ul class="tag-list">
+          <li>HTML</li>
+          <li>CSS</li>
+          <li>GitHub Pages</li>
+          <li>Django planned</li>
+        </ul>
+
+        <h3>Overview &amp; Goal</h3>
+        <p>
+          The current site is a static portfolio used to present resume
+          information, project write-ups, and a contact path. The goal of this
+          refresh is a readable, accessible, and maintainable public site.
+        </p>
+
+        <h3>Architecture / Security Design</h3>
+        <p>
+          The site remains a static GitHub Pages deployment: HTML pages, one
+          stylesheet, and no application backend. Public pages omit personal
+          email, phone numbers, street addresses, and private infrastructure
+          details. Contact is limited to LinkedIn.
+        </p>
+
+        <h3>Tools &amp; Stack</h3>
+        <ul class="clean">
+          <li>Static HTML and CSS</li>
+          <li>GitHub Pages hosting</li>
+          <li>Shared header, footer, and Signal dark theme</li>
+        </ul>
+
+        <h3>Security Angle</h3>
+        <p>
+          A static site reduces application attack surface compared with a
+          custom backend. The public content is reviewed so it does not disclose
+          LAN addressing, overlay network addresses, hostnames, or other
+          operational details from the homelab.
+        </p>
+
+        <h3>Next Steps</h3>
+        <ul class="clean">
+          <li>Keep project write-ups current as lab work progresses.</li>
+          <li>Prepare a self-hosted Django portfolio as the next architecture step.</li>
+        </ul>
+      </article>
     </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <p>Craig Gratton · Security Analyst</p>
+        <p>
+          <a
+            href="https://www.linkedin.com/in/craig-gratton"
+            rel="noopener noreferrer"
+            >LinkedIn</a
+          >
+        </p>
+      </div>
+    </footer>
+
+    <script>
+      const toggle = document.querySelector(".nav-toggle");
+      const nav = document.querySelector("#primary-nav");
+      toggle.addEventListener("click", () => {
+        const open = nav.classList.toggle("is-open");
+        toggle.setAttribute("aria-expanded", String(open));
+      });
+    </script>
   </body>
+</html>
